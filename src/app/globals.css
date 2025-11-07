@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #F8E9E6;
+  --secondary-color: #3B4A6B;
+  --secondary-color-rgb: 59, 74, 107; /* Added for Chart.js grid lines */
+  --text-color: #FFFFFF;
+}
+
+body {
+  background-color: var(--primary-color);
+  color: var(--text-color);
+}
